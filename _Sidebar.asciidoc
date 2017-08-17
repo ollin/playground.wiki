@@ -1,2 +1,2 @@
-* Sidebar
-* Dada
+Suchmaschinen
+* https://duckduckgo.com/[duckduckgo]
